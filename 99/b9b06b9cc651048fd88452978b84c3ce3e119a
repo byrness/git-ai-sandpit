@@ -1,0 +1,9 @@
+.github/workflows/git-ai.yaml
+  ai_agent 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "99b9b06b9cc651048fd88452978b84c3ce3e119a",
+  "prompts": {}
+}
