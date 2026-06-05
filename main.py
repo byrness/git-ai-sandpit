@@ -1,3 +1,6 @@
+from datetime import date
+
+
 def main():
     print(
         r"""\
@@ -15,6 +18,7 @@ def main():
  |___/                                               |_|            
 """
     )
+    print(f"Today's date: {date.today()}")
 
 
 if __name__ == "__main__":
