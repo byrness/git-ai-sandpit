@@ -1,0 +1,14 @@
+main.py
+  h_ee58553fa604eb 6-8,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "d1c03d357e70d32a37266ecf7db7ee5eba06558c",
+  "prompts": {},
+  "humans": {
+    "h_ee58553fa604eb": {
+      "author": "Stephen Byrnes <byrness@gmail.com>"
+    }
+  }
+}
