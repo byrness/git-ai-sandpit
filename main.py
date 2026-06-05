@@ -4,7 +4,9 @@ from datetime import datetime
 
 def main():
     print(
-        r"""\
+        r"""
+
+--------------------------------------------------------------------
  _   _      _ _          __                     
 | | | | ___| | | ___    / _|_ __ ___  _ __ ___  
 | |_| |/ _ \ | |/ _ \  | |_| '__/ _ \| '_ ` _ \ 
@@ -21,7 +23,7 @@ def main():
     )
     print(f"The date is: {date.today()}")
     print(f"The time is: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}")
-
+    print("--------------------------------------------------------------------\n")
 
 if __name__ == "__main__":
     main()
