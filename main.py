@@ -1,4 +1,5 @@
 from datetime import date
+from datetime import datetime
 
 
 def main():
@@ -18,7 +19,8 @@ def main():
  |___/                                               |_|            
 """
     )
-    print(f"Today's date: {date.today()}")
+    print(f"The date is: {date.today()}")
+    print(f"The time is: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}")
 
 
 if __name__ == "__main__":
