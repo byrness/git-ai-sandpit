@@ -1,0 +1,25 @@
+main.py
+  s_c2478880b6332e::t_97ab7ab24cf257 2-4
+  h_ee58553fa604eb 7-9,26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "fb5bfb3708618cb4c8bc147b49f861424067884a",
+  "prompts": {},
+  "humans": {
+    "h_ee58553fa604eb": {
+      "author": "Stephen Byrnes <byrness@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_c2478880b6332e": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "2b5510b3-b66e-4366-afa1-4a40643f4d0b",
+        "model": "unknown"
+      },
+      "human_author": "Stephen Byrnes <byrness@gmail.com>"
+    }
+  }
+}
