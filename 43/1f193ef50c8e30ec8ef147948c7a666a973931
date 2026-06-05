@@ -1,0 +1,19 @@
+README.md
+  s_c2478880b6332e::t_258cc31179e559 2-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "431f193ef50c8e30ec8ef147948c7a666a973931",
+  "prompts": {},
+  "sessions": {
+    "s_c2478880b6332e": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "2b5510b3-b66e-4366-afa1-4a40643f4d0b",
+        "model": "unknown"
+      },
+      "human_author": "Stephen Byrnes <byrness@gmail.com>"
+    }
+  }
+}
